@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Aimobix Plus</string>
+    <!-- Navigation -->
+    <string name="nav_home">خانه</string>
+    <string name="nav_services">سرویس‌ها</string>
+    <string name="nav_settings">تنظیمات</string>
+    <string name="nav_profile">پروفایل</string>
+    <string name="nav_logs">لاگ‌ها</string>
+
+    <!-- Home -->
+    <string name="home_title">Aimobix Plus</string>
+    <string name="home_service_status">وضعیت سرویس</string>
+    <string name="home_service_active">فعال</string>
+    <string name="home_service_inactive">غیرفعال</string>
+    <string name="home_state_idle">قطع شده</string>
+    <string name="home_state_connecting">در حال اتصال…</string>
+    <string name="home_state_connected">متصل</string>
+    <string name="home_state_disconnecting">در حال قطع اتصال…</string>
+    <string name="home_connect">اتصال</string>
+    <string name="home_disconnect">قطع اتصال</string>
+    <string name="home_public_ip">IP عمومی</string>
+    <string name="home_location">موقعیت تقریبی</string>
+    <string name="home_method">روش اتصال</string>
+    <string name="home_method_dns_shield">سپر DNS (وی‌پی‌ان محلی)</string>
+    <string name="home_duration">مدت اتصال</string>
+    <string name="home_traffic_down">دریافتی</string>
+    <string name="home_traffic_up">ارسالی</string>
+    <string name="home_dns_server">سرور DNS</string>
+    <string name="home_blocked_queries">درخواست‌های مسدودشده</string>
+    <string name="home_value_unknown">—</string>
+    <string name="home_checking">در حال بررسی…</string>
+    <string name="home_refresh_ip">بررسی مجدد IP</string>
+    <string name="home_hint_unprotected">اتصال شما محافظت نمی‌شود. برای فعال‌سازی سپر DNS روی دکمه بزنید.</string>
+    <string name="home_hint_protected">ترافیک DNS شما محافظت‌شده و بدون تبلیغات است.</string>
+    <string name="home_permission_required">برای اتصال، اجازه VPN لازم است.</string>
+    <string name="home_info_section">اطلاعات اتصال</string>
+
+    <!-- Services -->
+    <string name="services_title">مدیریت سرویس‌ها</string>
+    <string name="services_subtitle">روش‌های اتصال و وضعیت آن‌ها</string>
+    <string name="srv_dns_desc">یک وی‌پی‌ان محلی که تمام درخواست‌های DNS را امن می‌کند و تبلیغات را مسدود می‌سازد. بدون نیاز به حساب کاربری یا سرور — کاملاً روی دستگاه شما اجرا می‌شود.</string>
+    <string name="srv_dns_info">DNS: %1$s · تبلیغات مسدودشده: %2$d</string>
+    <string name="srv_dns_configure">پیکربندی DNS</string>
+    <string name="srv_status_ready">آماده اتصال</string>
+    <string name="srv_status_active">در حال استفاده</string>
+    <string name="srv_status_requires_core">نیازمند هسته رسمی</string>
+    <string name="srv_requires_core_reason">تونل‌زنی با این پروتکل به هسته رسمی نیاز دارد که در برنامه قرار نگرفته است. کانفیگ خود را در بخش زیر ذخیره کنید؛ روی دستگاه رمزنگاری می‌شود. اگر کلاینت رسمی پروتکل نصب باشد می‌توانید کانفیگ را در آن باز کنید.</string>
+    <string name="srv_import_config">دریافت کانفیگ</string>
+    <string name="srv_import_hint">لینک vless:// یا vmess:// یا trojan:// یا ss:// یا کانفیگ WireGuard را قرار دهید</string>
+    <string name="srv_import_btn">ذخیره کانفیگ</string>
+    <string name="srv_import_success">کانفیگ ذخیره شد (روی دستگاه رمزنگاری می‌شود)</string>
+    <string name="srv_import_invalid">قالب کانفیگ قابل تشخیص نیست</string>
+    <string name="srv_open_official">باز کردن در کلاینت رسمی</string>
+    <string name="srv_official_missing">کلاینت رسمی روی دستگاه نصب نیست</string>
+    <string name="srv_copy_config">کپی کانفیگ</string>
+    <string name="srv_copied">در حافظه کپی شد</string>
+    <string name="srv_delete_config">حذف کانفیگ</string>
+    <string name="srv_connection_info">اطلاعات اتصال</string>
+    <string name="srv_no_config">هنوز کانفیگی ذخیره نشده است</string>
+    <string name="srv_config_details">پروتکل: %1$s · سرور: %2$s</string>
+
+    <!-- Settings -->
+    <string name="settings_title">تنظیمات</string>
+    <string name="settings_section_dns">DNS</string>
+    <string name="dns_preset_cloudflare">کلادفلر</string>
+    <string name="dns_preset_google">گوگل</string>
+    <string name="dns_preset_adguard">AdGuard</string>
+    <string name="dns_preset_opendns">OpenDNS</string>
+    <string name="dns_preset_shecan">شکن</string>
+    <string name="dns_preset_radar">رادار گیم</string>
+    <string name="dns_custom">DNS سفارشی</string>
+    <string name="dns_custom_hint">آدرس IP وارد کنید، مثلاً 178.22.122.100</string>
+    <string name="dns_apply">اعمال</string>
+    <string name="dns_applied">DNS ذخیره شد؛ در اتصال بعدی استفاده می‌شود.</string>
+    <string name="dns_invalid">آدرس IP نامعتبر است</string>
+    <string name="dns_restart_hint">برای اعمال فوری، اتصال را قطع و دوباره وصل کنید.</string>
+    <string name="settings_section_adblock">مسدودسازی تبلیغات</string>
+    <string name="adblock_toggle">مسدودسازی تبلیغات و ردیاب‌ها از طریق DNS</string>
+    <string name="adblock_desc">دامنه‌های تبلیغاتی و ردیاب‌ها با پاسخ صفر مسدود می‌شوند. فقط هنگام اتصال فعال است.</string>
+    <string name="settings_section_apps">استثنای برنامه‌ها</string>
+    <string name="apps_exceptions_desc">برنامه‌های انتخاب‌شده کاملاً از تونل VPN خارج می‌شوند.</string>
+    <string name="apps_pick">انتخاب برنامه‌ها برای استثنا</string>
+    <string name="apps_selected_count">%1$d برنامه استثنا شده است</string>
+    <string name="settings_section_notifications">اعلان‌ها</string>
+    <string name="notif_toggle_show_ip">نمایش IP در اعلان اتصال</string>
+    <string name="settings_section_language">زبان</string>
+    <string name="lang_system">سیستم</string>
+    <string name="lang_fa">فارسی</string>
+    <string name="lang_en">انگلیسی</string>
+    <string name="settings_section_theme">پوسته</string>
+    <string name="theme_system">سیستم</string>
+    <string name="theme_dark">تاریک</string>
+    <string name="theme_light">روشن</string>
+    <string name="settings_section_color">رنگ اصلی</string>
+    <string name="settings_section_logs">لاگ‌ها</string>
+    <string name="settings_view_logs">مشاهده و خروجی گرفتن از لاگ‌های اتصال</string>
+
+    <!-- Profile -->
+    <string name="profile_title">پروفایل</string>
+    <string name="profile_plan">اشتراک</string>
+    <string name="profile_plan_free">حالت محلی رایگان</string>
+    <string name="profile_plan_desc">سپر DNS و همه قابلیت‌های محلی رایگان است و نیازی به حساب کاربری ندارد.</string>
+    <string name="profile_account_info">اطلاعات حساب</string>
+    <string name="profile_local_user">کاربر محلی</string>
+    <string name="profile_open_settings">تنظیمات برنامه</string>
+    <string name="profile_about">درباره برنامه</string>
+    <string name="profile_version">نسخه</string>
+    <string name="profile_terms">قوانین استفاده</string>
+    <string name="profile_privacy">سیاست حفظ حریم خصوصی</string>
+    <string name="terms_content">Aimobix Plus ابزاری برای محافظت از ترافیک DNS روی دستگاه خودتان است. با استفاده از آن، موافقت می‌کنید که فقط برای اهداف قانونی و مطابق قوانین اپراتور شبکه و کشور خود استفاده کنید. این برنامه پروکسی ناشناس ارائه نمی‌دهد و به هیچ سرور ناشناسی متصل نمی‌شود؛ همه سرورها را خودتان انتخاب می‌کنید یا سرویس‌های DNS عمومی شناخته‌شده هستند.</string>
+    <string name="privacy_content">Aimobix Plus هیچ داده‌ای به سرور ناشناس یا ثالث ارسال نمی‌کند. تنها درخواست‌های خارجی عبارت‌اند از: ۱) درخواست‌های DNS به سروری که خودتان انتخاب کرده‌اید، ۲) یک استعلام IP عمومی از سرویس عمومی برای نمایش در صفحه اصلی. کانفیگ‌های VPN ذخیره‌شده روی دستگاه رمزنگاری می‌شوند و هرگز به جایی ارسال نمی‌شوند. لاگ‌ها هیچ داده حساسی ندارند و مگر خودتان خروجی بگیرید، از دستگاه خارج نمی‌شوند.</string>
+    <string name="profile_source">پروژه در گیت‌هاب</string>
+
+    <!-- Logs -->
+    <string name="logs_title">لاگ‌های اتصال</string>
+    <string name="logs_empty">هنوز لاگی وجود ندارد</string>
+    <string name="logs_clear">پاک‌سازی لاگ‌ها</string>
+    <string name="logs_export">خروجی لاگ‌ها</string>
+    <string name="logs_cleared">لاگ‌ها پاک شد</string>
+    <string name="logs_export_started">در حال آماده‌سازی خروجی…</string>
+    <string name="log_level_info">INFO</string>
+    <string name="log_level_error">ERROR</string>
+    <string name="log_level_status">STATUS</string>
+
+    <!-- VPN / errors -->
+    <string name="vpn_permission_needed">اجازه VPN لازم است. لطفاً دیالوگ سیستم را تأیید کنید.</string>
+    <string name="vpn_started">سپر DNS متصل شد</string>
+    <string name="vpn_stopped">سپر DNS قطع شد</string>
+    <string name="vpn_connect_failed">اتصال ناموفق بود: %1$s</string>
+    <string name="vpn_dns_query_count">درخواست‌ها: %1$d · مسدودشده: %2$d</string>
+    <string name="notif_channel_name">وضعیت اتصال VPN</string>
+    <string name="notif_channel_desc">وضعیت اتصال VPN را نمایش می‌دهد</string>
+    <string name="notif_connected_title">Aimobix Plus متصل است</string>
+    <string name="notif_connected_text">محافظت‌شده از طریق %1$s</string>
+    <string name="notif_disconnect">قطع اتصال</string>
+    <string name="common_ok">تأیید</string>
+    <string name="common_cancel">لغو</string>
+    <string name="common_close">بستن</string>
+    <string name="common_save">ذخیره</string>
+</resources>

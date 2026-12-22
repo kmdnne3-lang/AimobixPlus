@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Aimobix Plus</string>
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_services">Services</string>
+    <string name="nav_settings">Settings</string>
+    <string name="nav_profile">Profile</string>
+    <string name="nav_logs">Logs</string>
+
+    <!-- Home -->
+    <string name="home_title">Aimobix Plus</string>
+    <string name="home_service_status">Service status</string>
+    <string name="home_service_active">Active</string>
+    <string name="home_service_inactive">Inactive</string>
+    <string name="home_state_idle">Disconnected</string>
+    <string name="home_state_connecting">Connecting…</string>
+    <string name="home_state_connected">Connected</string>
+    <string name="home_state_disconnecting">Disconnecting…</string>
+    <string name="home_connect">Connect</string>
+    <string name="home_disconnect">Disconnect</string>
+    <string name="home_public_ip">Public IP</string>
+    <string name="home_location">Location</string>
+    <string name="home_method">Connection method</string>
+    <string name="home_method_dns_shield">DNS Shield (local VPN)</string>
+    <string name="home_duration">Connection duration</string>
+    <string name="home_traffic_down">Downloaded</string>
+    <string name="home_traffic_up">Uploaded</string>
+    <string name="home_dns_server">DNS server</string>
+    <string name="home_blocked_queries">Blocked requests</string>
+    <string name="home_value_unknown">—</string>
+    <string name="home_checking">Checking…</string>
+    <string name="home_refresh_ip">Refresh IP</string>
+    <string name="home_hint_unprotected">Your connection is not protected. Tap the button to enable DNS Shield.</string>
+    <string name="home_hint_protected">Your DNS traffic is protected and ad-free.</string>
+    <string name="home_permission_required">VPN permission is required to connect.</string>
+    <string name="home_info_section">Connection information</string>
+
+    <!-- Services -->
+    <string name="services_title">Service management</string>
+    <string name="services_subtitle">Connection methods and their status</string>
+    <string name="srv_dns_desc">A local VPN that encrypts and secures all DNS queries and blocks ads. No account or server needed — it runs fully on your device.</string>
+    <string name="srv_dns_info">DNS: %1$s · Ads blocked: %2$d</string>
+    <string name="srv_dns_configure">Configure DNS</string>
+    <string name="srv_status_ready">Ready to connect</string>
+    <string name="srv_status_active">Currently in use</string>
+    <string name="srv_status_requires_core">Needs official core</string>
+    <string name="srv_requires_core_reason">Tunneling with this protocol requires an official core engine that is not bundled with the app. Import your config below; it stays encrypted on your device. You can open it in the official client of the protocol if installed.</string>
+    <string name="srv_import_config">Import config</string>
+    <string name="srv_import_hint">Paste a vless:// vmess:// trojan:// ss:// link or a WireGuard config</string>
+    <string name="srv_import_btn">Save config</string>
+    <string name="srv_import_success">Config saved (encrypted on device)</string>
+    <string name="srv_import_invalid">The config format could not be parsed</string>
+    <string name="srv_open_official">Open in official client</string>
+    <string name="srv_official_missing">Official client is not installed on this device</string>
+    <string name="srv_copy_config">Copy config</string>
+    <string name="srv_copied">Copied to clipboard</string>
+    <string name="srv_delete_config">Delete config</string>
+    <string name="srv_connection_info">Connection info</string>
+    <string name="srv_no_config">No config imported yet</string>
+    <string name="srv_config_details">Protocol: %1$s · Server: %2$s</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_section_dns">DNS</string>
+    <string name="dns_preset_cloudflare">Cloudflare</string>
+    <string name="dns_preset_google">Google</string>
+    <string name="dns_preset_adguard">AdGuard</string>
+    <string name="dns_preset_opendns">OpenDNS</string>
+    <string name="dns_preset_shecan">Shecan</string>
+    <string name="dns_preset_radar">Radar Game</string>
+    <string name="dns_custom">Custom DNS</string>
+    <string name="dns_custom_hint">Enter an IP address, e.g. 178.22.122.100</string>
+    <string name="dns_apply">Apply</string>
+    <string name="dns_applied">DNS saved. It will be used on the next connection.</string>
+    <string name="dns_invalid">Invalid IP address</string>
+    <string name="dns_restart_hint">To apply now, disconnect and reconnect.</string>
+    <string name="settings_section_adblock">Ad blocking</string>
+    <string name="adblock_toggle">Block ads and trackers via DNS</string>
+    <string name="adblock_desc">Domains of ads and trackers are answered with zero. Works only while connected.</string>
+    <string name="settings_section_apps">App exceptions</string>
+    <string name="apps_exceptions_desc">Selected apps bypass the VPN tunnel completely.</string>
+    <string name="apps_pick">Choose apps to exclude</string>
+    <string name="apps_selected_count">%1$d apps excluded</string>
+    <string name="settings_section_notifications">Notifications</string>
+    <string name="notif_toggle_show_ip">Show IP in the connection notification</string>
+    <string name="settings_section_language">Language</string>
+    <string name="lang_system">System</string>
+    <string name="lang_fa">Persian</string>
+    <string name="lang_en">English</string>
+    <string name="settings_section_theme">Theme</string>
+    <string name="theme_system">System</string>
+    <string name="theme_dark">Dark</string>
+    <string name="theme_light">Light</string>
+    <string name="settings_section_color">Accent color</string>
+    <string name="settings_section_logs">Logs</string>
+    <string name="settings_view_logs">View and export connection logs</string>
+
+    <!-- Profile -->
+    <string name="profile_title">Profile</string>
+    <string name="profile_plan">Subscription plan</string>
+    <string name="profile_plan_free">Free local mode</string>
+    <string name="profile_plan_desc">DNS Shield and all local features are free and do not need an account.</string>
+    <string name="profile_account_info">Account info</string>
+    <string name="profile_local_user">Local user</string>
+    <string name="profile_open_settings">App settings</string>
+    <string name="profile_about">About</string>
+    <string name="profile_version">Version</string>
+    <string name="profile_terms">Terms of use</string>
+    <string name="profile_privacy">Privacy policy</string>
+    <string name="terms_content">Aimobix Plus is a tool for protecting DNS traffic on your own device. You agree to use it only for lawful purposes and in accordance with the rules of your network operator and your country. The app does not provide anonymous proxying and does not connect to any unknown server; all servers are chosen by you or are well-known public DNS providers.</string>
+    <string name="privacy_content">Aimobix Plus sends no data to any anonymous or third-party server. The only external requests are: 1) DNS queries to the DNS server you select, 2) a lookup of your public IP from a public service to display it on the home screen. Imported VPN configs are stored encrypted on the device and are never sent anywhere. Logs contain no sensitive data and never leave the device unless you export them yourself.</string>
+    <string name="profile_source">Project on GitHub</string>
+
+    <!-- Logs -->
+    <string name="logs_title">Connection logs</string>
+    <string name="logs_empty">No logs yet</string>
+    <string name="logs_clear">Clear logs</string>
+    <string name="logs_export">Export logs</string>
+    <string name="logs_cleared">Logs cleared</string>
+    <string name="logs_export_started">Preparing export…</string>
+    <string name="log_level_info">INFO</string>
+    <string name="log_level_error">ERROR</string>
+    <string name="log_level_status">STATUS</string>
+
+    <!-- VPN / errors -->
+    <string name="vpn_permission_needed">VPN permission is required. Please approve the system dialog.</string>
+    <string name="vpn_started">DNS Shield connected</string>
+    <string name="vpn_stopped">DNS Shield disconnected</string>
+    <string name="vpn_connect_failed">Connection failed: %1$s</string>
+    <string name="vpn_dns_query_count">Queries: %1$d · Blocked: %2$d</string>
+    <string name="notif_channel_name">VPN Connection</string>
+    <string name="notif_channel_desc">Shows the VPN connection status</string>
+    <string name="notif_connected_title">Aimobix Plus is connected</string>
+    <string name="notif_connected_text">Protected via %1$s</string>
+    <string name="notif_disconnect">Disconnect</string>
+    <string name="common_ok">OK</string>
+    <string name="common_cancel">Cancel</string>
+    <string name="common_close">Close</string>
+    <string name="common_save">Save</string>
+</resources>
